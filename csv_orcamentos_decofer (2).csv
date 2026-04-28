@@ -1,0 +1,14 @@
+id_orcamento,id_item,ano,data_orcamento,cliente,categoria,subcategoria,tipo_execucao,tipo_unidade,usa_material_existente,tem_instalacao,descricao_item,material,acabamento,largura_m,altura_m,area_m2,metro_linear,quantidade,unidade,valor_total,valor_unitario,cidade,observacoes,confianca_classificacao
+0865,1,2026,2026-03-16,Grassi,Escada,Escada metálica,estrutura+acabamento,unidade,false,true,Escada com guarda corpo,Metal,Epóxi,0.70,2.87,,4.78,1,unidade,16900,,Indaial,,alta
+0868,1,2026,2026-03-17,Sr. Ivo,Coberturas,Cobertura metálica,estrutura+cobertura,m2,false,true,Cobertura 193m²,UDC + telha EPS,Epóxi,,,193,,1,m2,77900,403,Indaial,,alta
+0869,1,2026,2026-03-18,Sr. Leomar Becker,Fechamento,Fechamento metálico,estrutura+acabamento,unidade,false,true,Fechamento escada mezanino,UDC + telha,Epóxi,,,7,,1,unidade,3200,,Gaspar,,media
+0869,2,2026,2026-03-18,Sr. Leomar Becker,Fechamento,Fechamento metálico,estrutura+acabamento,unidade,false,true,Fechamento entre estruturas,UDC + telha,Epóxi,,,,1,unidade,13600,,Gaspar,,media
+0869,3,2026,2026-03-18,Sr. Leomar Becker,Mezanino,Mezanino metálico,estrutura,unidade,false,true,Mezanino 3.60x10.10,UDC + compensado,Epóxi,,,36.36,,1,unidade,33300,,Gaspar,,media
+0869,4,2026,2026-03-18,Sr. Leomar Becker,Mezanino,Mezanino metálico,estrutura,unidade,false,true,Mezanino 7.10x10.10,UDC + compensado,Epóxi,,,71.71,,1,unidade,64800,,Gaspar,,media
+0871,1,2026,2026-03-18,Baterias Tambósi,Porta,Porta de rolo,estrutura+acabamento,unidade,false,true,Portas de rolo (2),Metal,Galvanizado,2.78,2.78,,,2,unidade,9800,4900,Blumenau,,alta
+0885,1,2026,2026-03-24,Claudemir,Coberturas,Cobertura metálica,estrutura+cobertura,m2,false,true,Cobertura 106m²,UDC + telha EPS,Epóxi,,,106,,1,m2,49300,465,Indaial,,alta
+0888,1,2026,2026-03-25,Sr. Jean,Coberturas,Galpão metálico,estrutura+cobertura,m2,false,true,Galpão 188m²,UDC + telha,Epóxi,12,3,188,,1,m2,59600,317,Timbó,,alta
+0889,1,2026,2026-03-26,Sr. Roseney,Coberturas,Garagem metálica,estrutura+cobertura,m2,false,true,Garagem 121m²,UDC + telha,Epóxi,6.5,3.1,121,,1,m2,43900,362,Timbó,,alta
+0890,1,2026,2026-03-26,Dna. Flavia,Estrutura,Viga metálica,estrutura,unidade,false,true,Viga treliçada,Metal,PU,,,,,1,unidade,2940,,Indaial,,alta
+0892,1,2026,2026-03-27,Sr. Maycon,Coberturas,Galpão misto,estrutura+cobertura,m2,false,true,Galpão completo,Metal + alvenaria,Epóxi,12,6,430,,1,m2,341500,794,Rio dos Cedros,,alta
+0893,1,2026,2026-03-27,Sr. Luan,Fechamento,Fechamento metálico,estrutura+acabamento,m2,false,true,Fechamento 17m²,Tubo + chapa,Epóxi,,,17,,1,m2,4800,282,Timbó,,alta
